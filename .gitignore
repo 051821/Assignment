@@ -1,0 +1,34 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+
+.venv/
+venv/
+env/
+
+
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== Jupyter / IPython =====
+.ipynb_checkpoints/
+
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+
+
+# ===== IDEs =====
+.vscode/
+.idea/
+
